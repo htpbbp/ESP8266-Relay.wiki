@@ -28,7 +28,7 @@
 - 16* sockets
 
 ![NodeMCU](https://github.com/htpbbp/ESP8266-Relay/blob/master/Images/hw_esp8266.png)
-[Amazon Link](https://de.aliexpress.com/item/new-Wireless-module-CH340-NodeMcu-V3-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266/32556303666.html?spm=a2g0s.9042311.0.0.laTK47)
+[Aliexpress Link](https://de.aliexpress.com/item/new-Wireless-module-CH340-NodeMcu-V3-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266/32556303666.html?spm=a2g0s.9042311.0.0.laTK47)
 ![Kuman 8Relay Shield](https://github.com/htpbbp/ESP8266-Relay/blob/master/Images/hw_kuman.png)
 [Amazon Link](https://www.amazon.de/gp/product/B014L10Q52/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1)
 ![i2C PCF8574](https://github.com/htpbbp/ESP8266-Relay/blob/master/Images/hw_i2c.png)
